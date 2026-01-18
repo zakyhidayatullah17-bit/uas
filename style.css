@@ -1,0 +1,74 @@
+/* Smooth scroll agar perpindahan halaman terlihat halus */
+         body { background-color: #1F2937; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .bg-custom-brown { background-color: #a69393; }
+        .hero-carousel img { object-fit: cover; height: 600px; filter: brightness(0.8); }
+        .card-service { border: none; transition: transform 0.3s; background-color: #3d3936; }
+        .card-service:hover { transform: translateY(-10px); }
+        .card-img-top-fixed { height: 220px; object-fit: cover; }
+        .footer-section { background-color: #c6daeb; backdrop-filter: blur(10px); color: rgb(0, 0, 0); padding: 80px 0; }
+        .avatar-circle { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid rgb(32, 185, 44); }
+        .form-label-custom { font-weight: 600; color: #817a7a; font-size: 0.9rem; }
+        /* Offset untuk scroll agar tidak tertutup navbar yang fixed */
+        section { scroll-margin-top: 80px; }
+        .col-lg-8{background-color: #3d3936;}
+
+  .navbar {
+  background-color: rgba(73, 114, 160, 0.329); 
+  backdrop-filter: blur(10px); 
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  }
+
+  .carousel-item img {
+    width: 100%;
+    height: 105vh; 
+    object-fit: cover; 
+    object-position: center; 
+   }
+
+   .card-body{
+    border-radius: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 20px 40px rgba(45, 90, 39, 0.15);
+   }
+
+   .card-body:hover {
+    transform: translateY(-2px);
+}
+
+#kontak{
+    background-color: #c6daeb;
+}
+
+.navbar .card {
+    background: rgba(255, 255, 255, 0.301) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    transition: all 0.3s ease;
+}
+
+.navbar .profil {
+    background: #c6daeb;
+    text-decoration-color: #1F2937;
+    border: 2px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.navbar .card:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    transform: translateY(-2px);
+}
+
+.navbar a {
+    color: #F9FAFB !important;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.card-service{
+    background-color: #c6daeb;
+}
+
+.carousel-caption {
+    bottom: 30%;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
